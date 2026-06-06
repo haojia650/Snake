@@ -13,3 +13,21 @@
 - `D` 向右
 - `空格` 重新开始
 
+How to run:
+
+- Double-click run_snake.bat
+
+- Or execute python snake.py inside E:\Snake
+
+Controls:
+
+- W – Up
+
+- A – Left
+
+- S – Down
+
+- D – Right
+
+- Space – Restart
+
